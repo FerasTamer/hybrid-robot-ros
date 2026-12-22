@@ -2,18 +2,18 @@
 <package format="2">
   <name>hybrid_robot</name>
   <version>0.0.0</version>
-  <description>The hybrid_robot package</description>
+  <description>Differential-drive robot (URDF, Gazebo, RViz) with a polar-coordinate waypoint controller</description>
 
   <!-- One maintainer tag required, multiple allowed, one person per tag -->
   <!-- Example:  -->
   <!-- <maintainer email="jane.doe@example.com">Jane Doe</maintainer> -->
-  <maintainer email="batoul@todo.todo">batoul</maintainer>
+  <maintainer email="ferasaymantamer@gmail.com">Feras Tamer</maintainer>
 
 
   <!-- One license tag required, multiple allowed, one license per tag -->
   <!-- Commonly used license strings: -->
   <!--   BSD, MIT, Boost Software License, GPLv2, GPLv3, LGPLv2.1, LGPLv3 -->
-  <license>TODO</license>
+  <license>MIT</license>
 
 
   <!-- Url tags are optional, but multiple are allowed, one per tag -->
@@ -76,6 +76,12 @@
   <exec_depend>tf2_ros</exec_depend>
   <exec_depend>urdf</exec_depend>
   <exec_depend>xacro</exec_depend>
+  <exec_depend>gazebo_ros</exec_depend>
+  <exec_depend>gazebo_plugins</exec_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>joint_state_publisher</exec_depend>
+  <exec_depend>rviz</exec_depend>
+  <exec_depend>teleop_twist_keyboard</exec_depend>
 
 
   <!-- The export tag contains other, unspecified, tags -->
